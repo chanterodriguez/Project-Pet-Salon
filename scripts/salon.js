@@ -1,9 +1,4 @@
-/* ══════════════════════════════════════════
-   Pawlour — salon.js
-   Salon object literal and display functions
-══════════════════════════════════════════ */
-
-// ── Salon Object Literal ─────────────────
+// Salon Object Literal 
 
 const salon = {
   name: "Pawlour Boutique Pet Salon",
@@ -20,7 +15,7 @@ const salon = {
   }
 };
 
-// ── Top Bar — single line with separators ─
+//  Top Bar — single line with separators 
 
 function displaySalonInfo() {
   const salonInfo = document.getElementById("salon-info");
@@ -39,7 +34,7 @@ function displaySalonInfo() {
   }
 }
 
-// ── Footer Visit Us — multi-line ──────────
+// Footer Visit Us 
 
 function displayFooterSalonInfo() {
   const footerInfo = document.getElementById("footer-salon-info");
@@ -56,8 +51,6 @@ function displayFooterSalonInfo() {
       "</p>";
   }
 }
-
-// ── Run both on page load ─────────────────
 
 document.addEventListener("DOMContentLoaded", function () {
   displaySalonInfo();

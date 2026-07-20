@@ -1,12 +1,7 @@
-/* ══════════════════════════════════════════
-   Pawlour — main.js
-   jQuery: active nav · mobile nav ·
-           delete pet · dark mode
-══════════════════════════════════════════ */
 
 $(document).ready(function () {
 
-  /* ── 1. ACTIVE NAV LINK ──────────────── */
+  // ACTIVE NAV LINK
   var currentPage = window.location.pathname.split('/').pop() || 'index.html';
 
   $('.p-nav-links a').each(function () {
@@ -16,7 +11,7 @@ $(document).ready(function () {
     }
   });
 
-  /* ── 2. MOBILE NAV TOGGLE ────────────── */
+  // MOBILE NAV TOGGLE 
   $('.p-nav-toggler').on('click', function () {
     $('.p-nav-links').toggleClass('open');
   });
@@ -25,14 +20,14 @@ $(document).ready(function () {
     $('.p-nav-links').removeClass('open');
   });
 
-  /* ── 3. DELETE PET ───────────────────── */
+  // DELETE PET 
   $(document).on('click', '#body .btn-danger', function () {
     var index = parseInt($(this).data('index'));
     petsList.splice(index, 1);
     displayPets();
   });
 
-  /* ── 4. DARK MODE TOGGLE ─────────────── */
+  // DARK MODE TOGGLE  
   if (localStorage.getItem('pawlour-theme') === 'dark') {
     $('body').addClass('dark-mode');
     $('#dark-toggle').text('☀').attr('title', 'Switch to light mode');

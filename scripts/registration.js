@@ -1,10 +1,4 @@
-/* ══════════════════════════════════════════
-   Pawlour — registration.js
-   Pet objects · petsList array ·
-   displayPets · registerPet
-══════════════════════════════════════════ */
-
-// ── Pet Object Literals ──────────────────
+//  Pet Object Literals 
 
 const pet1 = {
   name:    "Mello",
@@ -31,8 +25,6 @@ const pet3 = {
 };
 
 // ── Pets Array ───────────────────────────
-// Load each pet individually from localStorage.
-// Falls back to default pets if nothing is saved.
 
 function loadPets() {
   let count = parseInt(localStorage.getItem("pawlourPetsCount")) || 0;
@@ -53,15 +45,10 @@ function loadPets() {
 let savedPets = loadPets();
 const petsList = savedPets ? savedPets : [pet1, pet2, pet3];
 
-// ── Save Helper ───────────────────────────
-// Saves each pet on its own localStorage line
+// ── Save on its own localStorage line
 
 function savePets() {
-  // Clear previous entries
-  let prevCount = parseInt(localStorage.getItem("pawlourPetsCount")) || 0;
-  for (let i = 0; i < prevCount; i++) {
-    localStorage.removeItem("pawlourPet_" + i);
-  }
+  
 
   // Save each pet individually
   for (let i = 0; i < petsList.length; i++) {
@@ -72,7 +59,6 @@ function savePets() {
   localStorage.setItem("pawlourPetsCount", petsList.length);
 }
 
-// ── Display Function ─────────────────────
 // Renders petsList into the #body tbody
 
 function displayPets() {
@@ -97,14 +83,10 @@ function displayPets() {
   }
 }
 
-// ── Register Pet Function ─────────────────
-// Called by the Submit button onclick
-
-// ── Register Pet Click Handler ────────────
 
 $(document).ready(function () {
 
-  // Render pets on page load
+
   displayPets();
 
   $("#registerBtn").click(function () {
