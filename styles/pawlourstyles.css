@@ -1,0 +1,781 @@
+/* ══════════════════════════════════════════
+   Pawlour — Boutique Pet Salon
+   Global Stylesheet
+
+
+/* ── 1. FONTS ─────────────────────────── */
+:root {
+  --noir:    #1A1A1A;
+  --blanc:   #F8F5F0;
+  --rose:    #D9BFB4;
+  --gold:    #B8966A;
+  --gold-lt: #D4B896;
+  --slate:   #9A9A9A;
+  --ink:     #2C2C2C;
+  --mist:    #E8E2DA;
+  --white:   #FFFFFF;
+}
+
+
+/* ── 2. RESET ──────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* ── 3. BASE ───────────────────────────── */
+body {
+  font-family: 'Jost', sans-serif;
+  background-color: var(--blanc);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+a { text-decoration: none; }
+
+
+/* ── 4. TYPOGRAPHY UTILITIES ───────────── */
+.kicker {
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 12px;
+}
+.kicker-light { color: var(--gold-lt); }
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  color: var(--noir);
+  line-height: 1.12;
+  margin-bottom: 16px;
+}
+.section-title-light { color: var(--blanc); }
+
+.section-body {
+  font-size: 0.92rem;
+  font-weight: 300;
+  color: var(--slate);
+  line-height: 1.85;
+  margin-bottom: 28px;
+}
+.section-body-light { color: rgba(255,255,255,0.55); }
+
+.gold-rule {
+  width: 36px;
+  height: 2px;
+  background: var(--gold);
+  margin-bottom: 24px;
+}
+
+
+/* ── 5. SECTION SPACING ────────────────── */
+.sec    { padding: 96px 0; }
+.sec-sm { padding: 64px 0; }
+
+
+/* ── 6. BUTTONS ────────────────────────── */
+.btn-p {
+  display: inline-block;
+  background-color: var(--noir);
+  color: var(--blanc) !important;
+  border: 1px solid var(--noir);
+  font-family: 'Jost', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 13px 36px;
+  border-radius: 0;
+  cursor: pointer;
+}
+.btn-p:hover { background-color: #333; }
+
+.btn-p-outline {
+  display: inline-block;
+  background: transparent;
+  color: var(--noir) !important;
+  border: 1px solid var(--ink);
+  font-family: 'Jost', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 13px 36px;
+  border-radius: 0;
+  cursor: pointer;
+}
+.btn-p-outline:hover {
+  background-color: var(--noir);
+  color: var(--blanc) !important;
+}
+
+.btn-p-white {
+  display: inline-block;
+  background: transparent;
+  color: var(--blanc) !important;
+  border: 1px solid rgba(255,255,255,0.5);
+  font-family: 'Jost', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 13px 36px;
+  border-radius: 0;
+  cursor: pointer;
+}
+.btn-p-white:hover {
+  background-color: rgba(255,255,255,0.1);
+  border-color: var(--blanc);
+}
+
+.btn-register {
+  background-color: var(--noir);
+  color: var(--blanc);
+  border: 1px solid var(--noir);
+  border-radius: 0;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 12px 36px;
+  cursor: pointer;
+}
+.btn-register:hover { background-color: #333; }
+
+.btn-reset {
+  background: transparent;
+  color: var(--slate);
+  border: 1px solid var(--mist);
+  border-radius: 0;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 12px 36px;
+  cursor: pointer;
+}
+.btn-reset:hover {
+  border-color: var(--slate);
+  color: var(--ink);
+}
+
+
+/* ── 7. NAVIGATION ─────────────────────── */
+nav.p-nav {
+  border-top: 3px solid var(--gold);
+  background-color: var(--noir);
+  padding: 0 48px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.p-nav-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--blanc);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.p-nav-brand:hover { color: var(--gold-lt); }
+
+.p-nav-links {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.p-nav-links a {
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--slate);
+  transition: color 0.2s;
+}
+.p-nav-links a:hover,
+.p-nav-links a.active { color: var(--gold-lt); }
+
+.p-nav-toggler {
+  display: none;
+  background: none;
+  border: 1px solid rgba(255,255,255,0.25);
+  padding: 6px 9px;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 4px;
+}
+.p-nav-toggler span {
+  display: block;
+  width: 20px;
+  height: 1.5px;
+  background: var(--blanc);
+}
+
+
+/* ── 8. SALON INFO BAR ─────────────────── */
+.salon-bar {
+  background-color: #111;
+  padding: 9px 0;
+  text-align: center;
+}
+.salon-bar p {
+  font-size: 0.65rem;
+  font-weight: 300;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--slate);
+  margin: 0;
+}
+.salon-bar .dot { color: var(--gold); margin: 0 10px; }
+
+
+/* ── 9. SITE IMAGES ── */
+.img-wrap {
+  overflow: hidden;
+  border-radius: 2px;
+  width: 100%;
+}
+.site-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+
+/* ── 10. HERO ──────────────────────────── */
+.hero {
+  background-color: var(--noir);
+  padding: 100px 0;
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+}
+
+
+/* ── 11. HOME — STORY ──────────────────── */
+.story-sec { background-color: var(--white); }
+
+
+/* ── 12. HOME — SERVICES PREVIEW ──────── */
+.svc-preview-sec { background-color: var(--blanc); }
+
+.svc-card {
+  background: var(--white);
+  border: 1px solid var(--mist);
+  border-bottom: 3px solid transparent;
+  border-radius: 2px;
+  padding: 28px 22px;
+  height: 100%;
+}
+.svc-card:hover { border-bottom-color: var(--gold); }
+.svc-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--noir);
+  margin-bottom: 8px;
+}
+.svc-card p {
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: var(--slate);
+  line-height: 1.75;
+  margin: 0;
+}
+
+
+/* ── 13. HOME — WHY CHOOSE US ──────────── */
+.why-sec { background-color: var(--white); }
+
+.why-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+}
+.why-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--mist);
+  font-size: 0.88rem;
+  color: var(--ink);
+  line-height: 1.5;
+}
+.why-list li:last-child { border-bottom: none; }
+.why-check { color: var(--gold); font-size: 0.75rem; margin-top: 3px; flex-shrink: 0; }
+
+
+/* ── 14. HOME — TESTIMONIALS ───────────── */
+.testimonials-sec { background-color: var(--blanc); }
+
+.t-card {
+  background: var(--white);
+  border: 1px solid var(--mist);
+  border-radius: 2px;
+  padding: 32px 26px;
+  height: 100%;
+}
+.t-card:hover { border-color: var(--rose); }
+.t-card .quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  color: var(--rose);
+  line-height: 0.8;
+  display: block;
+  margin-bottom: 12px;
+}
+.t-card blockquote {
+  font-size: 0.88rem;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--ink);
+  line-height: 1.8;
+  margin-bottom: 20px;
+  border: none;
+  padding: 0;
+}
+.t-card .reviewer { display: flex; align-items: center; gap: 12px; }
+.t-card .avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--mist);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 0.8rem;
+  color: var(--slate);
+  flex-shrink: 0;
+}
+.t-card .r-name { font-size: 0.8rem; font-weight: 600; color: var(--noir); display: block; }
+.t-card .r-pet  { font-size: 0.72rem; color: var(--slate); }
+
+
+/* ── 15. HOME — CTA BANNER ─────────────── */
+.cta-banner { background-color: var(--noir); text-align: center; }
+.cta-banner .section-title { font-size: clamp(1.5rem,3.5vw,2.25rem); margin-bottom: 14px; }
+
+
+/* ── 16. ABOUT — GROOMERS ──────────────── */
+.groomers-sec { background-color: var(--blanc); }
+
+.g-card {
+  background: var(--white);
+  border: 1px solid var(--mist);
+  border-radius: 2px;
+  overflow: hidden;
+  height: 100%;
+}
+.g-card:hover { border-color: var(--gold); }
+.g-card .g-photo { width: 100%; height: 260px; }
+.g-card .g-info  { padding: 24px; }
+.g-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--noir);
+  margin-bottom: 3px;
+}
+.g-card .g-role {
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 12px;
+}
+.g-card p {
+  font-size: 0.82rem;
+  font-weight: 300;
+  color: var(--slate);
+  line-height: 1.75;
+  margin: 0;
+}
+
+
+/* ── 17. ABOUT — PROMISE ───────────────── */
+.promise-sec { background-color: var(--noir); }
+
+
+/* ── 18. SERVICES — FULL CARDS ─────────── */
+.svc-full-sec { background-color: var(--blanc); }
+
+.svc-full-card {
+  background: var(--white);
+  border: 1px solid var(--mist);
+  border-radius: 2px;
+  padding: 36px 28px;
+  height: 100%;
+}
+.svc-full-card:hover { border-color: var(--gold); }
+.svc-full-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--noir);
+  margin-bottom: 10px;
+}
+.svc-full-card p {
+  font-size: 0.84rem;
+  font-weight: 300;
+  color: var(--slate);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+.svc-full-card .price {
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+
+/* ── 19. REGISTRATION — LAYOUT & FORM ──── */
+
+.page {
+  padding: 48px 32px 96px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.page-heading  { margin-bottom: 36px; }
+.page-eyebrow {
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--noir);
+  margin: 0;
+}
+.reg-card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--noir);
+  margin-bottom: 4px;
+}
+.reg-card-sub {
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--slate);
+  margin-bottom: 24px;
+}
+
+/* Bootstrap form overrides */
+.form-label {
+  font-family: 'Jost', sans-serif;
+  font-size: 0.67rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--slate);
+  margin-bottom: 6px;
+}
+.form-control,
+.form-select {
+  border-radius: 0;
+  border-color: var(--mist);
+  background-color: var(--blanc);
+  font-family: 'Jost', sans-serif;
+  font-size: 0.9rem;
+  color: var(--ink);
+  padding: 10px 14px;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(184,150,106,0.15);
+  background-color: var(--blanc);
+}
+.form-control::placeholder { color: var(--slate); font-weight: 300; }
+textarea.form-control { resize: vertical; min-height: 100px; }
+
+/* Validation error state */
+.field-error,
+.field-error.form-control,
+.field-error.form-select {
+  border: solid 2px red !important;
+  border-color: red !important;
+}
+
+
+/* ── 20. REGISTRATION — TABLE ──────────── */
+
+/* Headings styled like h3 (Playfair) */
+.table thead th,
+.table th {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  color: var(--noir) !important;
+}
+
+/* Cells styled like p (Jost) */
+.table tbody td,
+.table td {
+  font-family: 'Jost', sans-serif !important;
+  font-size: 0.95rem !important;
+  font-weight: 300 !important;
+  color: var(--ink) !important;
+  line-height: 1.6 !important;
+}
+
+/* Gold borders */
+.table-bordered,
+.table-bordered > :not(caption) > * > *,
+.table > :not(caption) > * > * {
+  border-color: var(--gold) !important;
+}
+
+/* Gold-lt hover */
+.table-hover > tbody > tr:hover > * {
+  background-color: var(--gold-lt) !important;
+  color: var(--noir) !important;
+}
+
+
+/* ── 21. REGISTRATION — SUCCESS MESSAGE ── */
+#form-success {
+  display: none;
+  background: var(--blanc);
+  border: 1px solid var(--gold);
+  border-left: 4px solid var(--gold);
+  padding: 14px 18px;
+  font-size: 0.84rem;
+  color: var(--ink);
+  border-radius: 0;
+  margin-top: 20px;
+}
+
+
+/* ── 22. FOOTER ────────────────────────── */
+footer.p-footer {
+  background-color: var(--noir);
+  padding: 56px 0 32px;
+  border-top: 3px solid var(--gold);
+}
+.f-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--blanc);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 4px;
+}
+.f-tagline {
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 16px;
+}
+.f-body  { font-size: 0.8rem; font-weight: 300; color: var(--slate); line-height: 1.8; }
+.f-heading {
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--slate);
+  display: block;
+  margin-bottom: 16px;
+}
+.f-links { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.f-links a { font-size: 0.78rem; color: rgba(255,255,255,0.45); transition: color 0.2s; }
+.f-links a:hover { color: var(--gold-lt); }
+.f-copy {
+  font-size: 0.62rem;
+  color: rgba(255,255,255,0.2);
+  letter-spacing: 0.1em;
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+/* ── 23. DARK MODE TOGGLE ──────────────── */
+.dark-toggle {
+  background: none;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: var(--slate);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  padding: 0;
+  margin-left: 8px;
+  flex-shrink: 0;
+}
+.dark-toggle:hover { border-color: var(--gold); color: var(--gold-lt); }
+
+
+/* ── 24. DARK MODE OVERRIDES ───────────── */
+body.dark-mode { background-color: #0D0D0D; color: #D9D0C7; }
+
+/* Page backgrounds */
+body.dark-mode .story-sec,
+body.dark-mode .why-sec                            { background-color: #141414; }
+body.dark-mode .svc-preview-sec,
+body.dark-mode .testimonials-sec,
+body.dark-mode .groomers-sec,
+body.dark-mode .svc-full-sec                       { background-color: #0D0D0D; }
+
+/* Typography */
+body.dark-mode .section-title  { color: #E8E2DA; }
+body.dark-mode .section-body   { color: #666; }
+body.dark-mode .page-title     { color: #E8E2DA; }
+body.dark-mode .reg-card-title { color: #E8E2DA; }
+
+/* Why list */
+body.dark-mode .why-list li    { color: #C8C0B8; border-bottom-color: #252525; }
+
+/* Service cards */
+body.dark-mode .svc-card,
+body.dark-mode .svc-full-card  { background: #1A1A1A; border-color: #252525; }
+body.dark-mode .svc-card h4,
+body.dark-mode .svc-full-card h4 { color: #E8E2DA; }
+body.dark-mode .svc-card p,
+body.dark-mode .svc-full-card p  { color: #666; }
+
+/* Testimonial cards */
+body.dark-mode .t-card         { background: #1A1A1A; border-color: #252525; }
+body.dark-mode .t-card blockquote { color: #888; }
+body.dark-mode .t-card .r-name { color: #E8E2DA; }
+body.dark-mode .t-card .r-pet  { color: #555; }
+body.dark-mode .t-card .avatar { background-color: #252525; color: #666; }
+body.dark-mode .t-card .quote  { color: #3A2E28; }
+
+/* Groomer cards */
+body.dark-mode .g-card         { background: #1A1A1A; border-color: #252525; }
+body.dark-mode .g-card h4      { color: #E8E2DA; }
+body.dark-mode .g-card p       { color: #666; }
+
+/* Image placeholders */
+body.dark-mode .img-ph         { background-color: #1A1A1A; border-color: #2E2620; }
+
+/* Registration — form card */
+body.dark-mode .bg-white       { background-color: #1A1A1A !important; border-color: #252525 !important; }
+
+/* Registration — form inputs */
+body.dark-mode .form-control,
+body.dark-mode .form-select    { background-color: #222; border-color: #303030; color: #D9D0C7; }
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus { background-color: #282828; border-color: var(--gold); }
+body.dark-mode .form-control::placeholder { color: #444; }
+body.dark-mode .form-select option        { background-color: #222; }
+
+/* Registration — table */
+body.dark-mode .table,
+body.dark-mode .table-light,
+body.dark-mode .table-light > :not(caption) > *,
+body.dark-mode .table > :not(caption) > * {
+  background-color: #1A1A1A !important;
+  --bs-table-bg: #1A1A1A;
+}
+body.dark-mode .table thead th {
+  background-color: #222 !important;
+  color: var(--gold-lt) !important;
+  border-color: var(--gold) !important;
+}
+body.dark-mode .table tbody,
+body.dark-mode .table tbody tr,
+body.dark-mode .table tbody td {
+  background-color: #222 !important;
+  color: #D9D0C7 !important;
+  border-color: #D9D0C7 !important;
+  --bs-table-bg: #222;
+  --bs-table-color: var(--gold);
+}
+body.dark-mode .table-hover > tbody > tr:hover > * {
+  background-color: #2A2A2A !important;
+  color: #E8E2DA !important;
+}
+body.dark-mode .table-bordered,
+body.dark-mode .table-bordered > :not(caption) > * > * { border-color: #303030 !important; }
+
+/* Registration — success message */
+body.dark-mode #form-success {
+  background: #131A11;
+  border-color: var(--gold);
+  border-left-color: var(--gold);
+  color: #C8D4C0;
+}
+
+/* Outline buttons */
+body.dark-mode .btn-p-outline  { color: #D9D0C7 !important; border-color: #444; }
+body.dark-mode .btn-p-outline:hover { background-color: #2A2A2A; border-color: #666; color: #E8E2DA !important; }
+
+
+/* ── 25. DARK MODE TRANSITION ──────────── */
+body,
+body *,
+body .form-control,
+body .form-select,
+body .svc-card,
+body .t-card,
+body .g-card,
+body .svc-full-card,
+body .img-ph {
+  transition: background-color ease 0.6s, color ease 0.6s, border-color ease 0.6s;
+}
+
+
+/* ── 26. RESPONSIVE ────────────────────── */
+@media (max-width: 991px) {
+  nav.p-nav          { padding: 0 24px; }
+  .p-nav-links       { display: none; }
+  .p-nav-links.open  {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 64px; left: 0; right: 0;
+    background: var(--noir);
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 20px 28px 28px;
+    gap: 16px;
+    z-index: 999;
+  }
+  .p-nav-toggler { display: flex; }
+  .hero           { padding: 64px 0; min-height: auto; }
+  .sec            { padding: 64px 0; }
+  .sec-sm         { padding: 48px 0; }
+}
+
+@media (max-width: 576px) {
+  .salon-bar { display: none; }
+  .page      { padding: 32px 16px 64px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body, body *, .svc-card, .g-card, .svc-full-card { transition: none; }
+}

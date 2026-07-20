@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pawlour — Boutique Pet Salon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles/pawlourstyles.css" />
+</head>
+<body>
+
+  <!-- SALON INFO BAR -->
+  <div class="salon-bar">
+    <div class="container">
+      <div id="salon-info">
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="p-nav">
+    <a href="index.html" class="p-nav-brand">Pawlour</a>
+    <button class="p-nav-toggler" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="p-nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="registration.html">Registration</a></li>
+    <li>
+        <button class="dark-toggle" id="dark-toggle" aria-label="Toggle dark mode" title="Switch to dark mode">☾</button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="kicker kicker-light reveal">Because every pet deserves to shine</span>
+          <h1 class="section-title section-title-light reveal reveal-d1" style="font-size:clamp(2.25rem,5vw,3.75rem);">
+            Professional Pet Grooming for Happy, Healthy Companions
+          </h1>
+          <p class="section-body section-body-light reveal reveal-d2">
+            At Pawlour, we create a calm, welcoming environment where every pet receives
+            gentle, individualized attention from experienced groomers who truly love what they do.
+          </p>
+          <div class="d-flex gap-3 flex-wrap reveal reveal-d3">
+            <a href="registration.html" class="btn-p-white">Register Your Pet</a>
+            <a href="services.html" class="btn-p-white">View Services</a>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal reveal-d2">
+          <div class="img-wrap">
+            <img src="images/Pawlour4.png" alt="Pet owner handing over a French Bulldog to a Pawlour groomer at the reception desk"
+                 class="site-img" style="width:100%; height:auto; display:block; border-radius:2px;"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- OUR STORY -->
+  <section class="sec story-sec">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 order-lg-2">
+          <div class="img-wrap">
+            <img src="images/Pawlour1.png"
+                 alt="Interior of the Pawlour boutique pet salon with marble grooming stations and brass fixtures"
+                 class="site-img"
+               style="width:100%; height:auto; display:block; border-radius:2px;" />
+          </div>
+        </div>
+        <div class="col-lg-6 order-lg-1">
+          <span class="kicker">More than a grooming appointment</span>
+          <div class="gold-rule"></div>
+          <h2 class="section-title">Where Beautiful Coats Begin with Trust and Care</h2>
+          <p class="section-body">
+            Every pet has a unique personality, and every grooming experience should reflect that.
+            We believe the best grooming happens when pets feel comfortable, respected, and safe.
+            That is why we never rush appointments &mdash; we build trust with every visit.
+          </p>
+          <p class="section-body" style="margin-bottom:28px;">
+            Our salon combines modern grooming techniques with a gentle approach that prioritizes
+            your pet's wellbeing. Clean facilities, quality products, and attention to detail
+            ensure every pet leaves looking their best and feeling even better.
+          </p>
+          <a href="about.html" class="btn-p-outline">Learn About Our Salon</a>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- FEATURED SERVICES -->
+  <section class="sec svc-preview-sec">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-lg-7">
+          <span class="kicker">Tailored grooming</span>
+          <div class="gold-rule"></div>
+          <h2 class="section-title">Complete Grooming Packages Designed Around Your Pet</h2>
+          <p class="section-body" style="margin-bottom:0;">
+            No two pets are alike. Our services are tailored to suit different breeds,
+            coat types, and lifestyles using premium products and professional techniques.
+          </p>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-4 col-6">
+          <div class="svc-card">
+            
+            <h4>Luxury Bath & Blow Dry</h4>
+            <p>Deep cleanse, conditioner, and professional blow dry for a show-stopping finish.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-6">
+          <div class="svc-card">
+            
+            <h4>Full Breed-Specific Groom</h4>
+            <p>A complete groom tailored to your pet's breed standard and coat type.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-6">
+          <div class="svc-card">
+            
+            <h4>Puppy Introduction Groom</h4>
+            <p>A gentle first grooming experience to build confidence and positive associations.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-6">
+          <div class="svc-card">
+            
+            <h4>Nail Trimming</h4>
+            <p>Precise nail care to keep your pet comfortable and your floors scratch-free.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-6">
+          <div class="svc-card">
+            
+            <h4>De-shedding Treatment</h4>
+            <p>Specialist treatment to manage heavy shedding and improve coat health.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-6">
+          <div class="svc-card">
+            
+            <h4>Spa Package</h4>
+            <p>Our all-inclusive signature package &mdash; bath, groom, nails, ears, and teeth.</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5">
+        <a href="services.html" class="btn-p-outline">Explore All Services</a>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- WHY CHOOSE US -->
+  <section class="sec why-sec">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="kicker">The Pawlour difference</span>
+          <div class="gold-rule"></div>
+          <h2 class="section-title">Professional Grooming with a Gentle Touch</h2>
+          <p class="section-body">
+            Choosing a groomer means placing your pet in someone else's care &mdash; a responsibility
+            we never take lightly. Our team creates positive experiences through patience,
+            kindness, and expert technique.
+          </p>
+          <ul class="why-list">
+            <li><span class="why-check">&#10003;</span> Experienced, certified professional groomers</li>
+            <li><span class="why-check">&#10003;</span> Clean and hygienic salon facilities</li>
+            <li><span class="why-check">&#10003;</span> Calm, pet-friendly environment</li>
+            <li><span class="why-check">&#10003;</span> Personalized grooming consultations</li>
+            <li><span class="why-check">&#10003;</span> Premium grooming products only</li>
+            <li><span class="why-check">&#10003;</span> Care tailored to every breed and coat type</li>
+            <li><span class="why-check">&#10003;</span> Honest communication, exceptional service</li>
+          </ul>
+          <a href="registration.html" class="btn-p">Book Your First Appointment</a>
+        </div>
+        <div class="col-lg-6">
+          <div class="img-wrap">
+            <img src="images/Pawlour2.png"
+                   alt="Pawlour groomer carefully trimming a Shih Tzu on a marble grooming table"
+                 class="site-img"
+                 style="width:100%; height:auto; display:block; border-radius:2px;" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- TESTIMONIALS -->
+  <section class="sec testimonials-sec">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="kicker" style="display:block;text-align:center;">Happy pets. Happy owners.</span>
+        <div class="gold-rule mx-auto"></div>
+        <h2 class="section-title">The Smiles Speak for Themselves</h2>
+        <p class="section-body" style="max-width:500px;margin:0 auto;">
+          Our greatest achievement is seeing pets leave relaxed and confident &mdash;
+          and seeing their owners delighted with the results.
+        </p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="t-card">
+            <span class="quote">&ldquo;</span>
+            <blockquote>
+              Luna came home looking like absolute royalty. The team at Pawlour is exceptional &mdash;
+              patient, skilled, and genuinely caring. She wagged her tail the whole way there.
+            </blockquote>
+            <div class="reviewer">
+              <div class="avatar">CM</div>
+              <div><span class="r-name">C. Mitchell</span><span class="r-pet">Golden Retriever parent</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="t-card">
+            <span class="quote">&ldquo;</span>
+            <blockquote>
+              Finally a salon that treats Mochi with the patience he deserves. He has always been
+              anxious, but the Pawlour team worked at his pace. Absolutely incredible.
+            </blockquote>
+            <div class="reviewer">
+              <div class="avatar">JT</div>
+              <div><span class="r-name">J. Torres</span><span class="r-pet">Shih Tzu parent</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="t-card">
+            <span class="quote">&ldquo;</span>
+            <blockquote>
+              Biscuit actually loves his appointments now &mdash; I never thought I would say that.
+              The Pawlour experience is clearly something special. We will not go anywhere else.
+            </blockquote>
+            <div class="reviewer">
+              <div class="avatar">RD</div>
+              <div><span class="r-name">R. Douglas</span><span class="r-pet">French Bulldog parent</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- FINAL CTA -->
+  <section class="sec cta-banner">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7 text-center">
+          <span class="kicker kicker-light" style="display:block;text-align:center;">Ready for a fresh new look?</span>
+          <h2 class="section-title section-title-light">
+            Give Your Pet the Grooming Experience They Deserve
+          </h2>
+          <p class="section-body section-body-light" style="max-width:500px;margin:0 auto 28px;">
+            Creating your pet's profile takes just a minute and helps us provide a safe,
+            personalized experience from the very first visit.
+          </p>
+          <div class="reveal">
+            <a href="registration.html" class="btn-p-white">Register Your Pet Today</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+ <footer class="p-footer">
+    <div class="container">
+      <div class="row g-4 justify-content-between align-items-start">
+ 
+        <div class="col-md-3">
+          <span class="f-heading">Navigate</span>
+          <ul class="f-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="registration.html">Registration</a></li>
+          </ul>
+        </div>
+ 
+        <div class="col-md-4 text-center">
+          <span class="f-brand">Pawlour</span>
+          <span class="f-tagline">Boutique Pet Salon</span>
+          <p class="f-body">Paris-inspired grooming for discerning pets and their owners. Where every visit is a positive experience.</p>
+        </div>
+ 
+        <div class="col-md-3 text-md-end">
+          <span class="f-heading" style="display:block; text-align:right;">Visit Us</span>
+          <div id="footer-salon-info"></div>
+        </div>
+        </div>
+      </div>
+      <p class="f-copy">&copy; 2026 Pawlour Boutique Pet Salon. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/scripts/salon.js"></script>
+  <script src="/scripts/pawlour.js"></script>
+</body>
+</html>
